@@ -15,6 +15,7 @@ I test AI tools, coding agents, and open-source workflows, then publish the repr
 
 #### Channels & Creator Store
 - **Mianbaoduo (面包多创作者主页，ID: `halflab`)**: [mbd.pub/o/halflab](https://mbd.pub/o/halflab)
+- **Zhihu (知乎)**: [半个内行](https://www.zhihu.com/people/halfinsider)
 - **Bilibili (B站)**: [半个内行](https://space.bilibili.com/1531477427)
 - **Weibo (微博)**: [半个内行HalfInsider](https://weibo.com/u/9048339182)
 - **X (Twitter)**: [@halfinsiderlab](https://x.com/halfinsiderlab)
