@@ -10,11 +10,16 @@ I test AI tools, coding agents, and open-source workflows, then publish the repr
 - Practical troubleshooting scripts & starter kits for creators and solo builders
 - Zero-hype engineering notes: setup, real run times, failure modes, and workarounds
 
-#### Channels
+#### Featured Open Guides
+- [comfyui-concat-diagnose](https://github.com/halfinsider/comfyui-concat-diagnose) — Free bilingual diagnostic guide for ComfyUI segmented video concat issues (`91→90` frame overlap, resolution mismatch, resume recovery) · [Online Page](https://halfinsider.github.io/comfyui-concat-diagnose/)
+
+#### Channels & Creator Store
+- **Mianbaoduo (面包多创作者主页，ID: `halflab`)**: [mbd.pub/o/halflab](https://mbd.pub/o/halflab)
+- **Bilibili (B站)**: [半个内行](https://space.bilibili.com/1531477427)
+- **Weibo (微博)**: [半个内行HalfInsider](https://weibo.com/u/9048339182)
 - **X (Twitter)**: [@halfinsiderlab](https://x.com/halfinsiderlab)
 - **YouTube**: [@halfinsider](https://www.youtube.com/@halfinsider)
-- **Bilibili**: [半个内行](https://space.bilibili.com/1531477427)
-- **Templates & Guides**: [halfinsider.gumroad.com](https://halfinsider.gumroad.com)
+- **Gumroad (English Kits)**: [halfinsider.gumroad.com](https://halfinsider.gumroad.com)
 
 ---
 
